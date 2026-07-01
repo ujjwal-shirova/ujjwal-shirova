@@ -4,7 +4,7 @@
 
 # Hi, I'm Ujjwal Tyagi 👋
 
-**Machine Learning Engineer · Computer Scientist · Researcher**
+**Machine Learning Engineer · Computer Scientist · AI Researcher**
 
 I train and build large language models, design model architectures, and turn research into systems people actually use.
 
