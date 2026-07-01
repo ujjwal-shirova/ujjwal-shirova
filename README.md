@@ -14,12 +14,9 @@ I train and build large language models, design model architectures, and turn re
 
 ### A bit about me
 
-I'm a machine learning engineer and computer scientist based in **India**, and the founder of **[Shirova AI](https://github.com/shirova-ai)** — a research lab where I work on frontier model training, architecture design, and the infrastructure that makes models useful in production.
+I'm a computer scientist and machine learning engineer based in **India** and the founder of **[Shirova AI](https://github.com/shirova-ai)** - a research lab where I work on frontier model training, architecture design and the infrastructure that makes models useful in production.
 
-My day-to-day lives between two worlds. On the research side, I think about model behavior, scaling, context, and how architectures learn — designing and training LLMs rather than just prompting them. On the engineering side, I build the full stack around those models: inference gateways, streaming pipelines, retrieval systems, sandboxed agents, and the product surfaces on top.
-
-I care less about demos and more about systems that hold up under real load, real users, and real constraints — built from India, for the world.
-
+My life is in between two worlds. For research, I think about model behavior, scale, context, and how architectures learn. Not just prompting LLMs, but designing and training them. On the engineering side I build out the whole stack around those models: inference gateways, streaming pipelines, retrieval systems, sandboxed agents and the product surfaces on top.
 ```text
 research  →  architecture  →  training  →  inference  →  product
 ```
