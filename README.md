@@ -38,7 +38,7 @@ research  →  architecture  →  training  →  inference  →  product
 
 <p align="left">
   <a href="https://twitter.com/Ujjwal_Shirova"><img src="https://img.shields.io/badge/X-@Ujjwal_Shirova-1DA1F2?style=flat-square&logo=x&logoColor=white" alt="X / Twitter"/></a>
-  <a href="https://www.linkedin.com/in/ujjwal-tyagi/"><img src="https://img.shields.io/badge/LinkedIn-ujjwal--tyagi-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/ujjwal-shirova/"><img src="https://img.shields.io/badge/LinkedIn-ujjwal--shirova-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://huggingface.co/ujjwal-shirova"><img src="https://img.shields.io/badge/%F0%9F%A4%97_Hugging_Face-ujjwal--shirova-FFD21E?style=flat-square&logoColor=black" alt="Hugging Face"/></a>
   <a href="https://github.com/ujjwal-shirova"><img src="https://img.shields.io/badge/GitHub-ujjwal--shirova-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
   <a href="https://shirova.com"><img src="https://img.shields.io/badge/Website-shirova.com-6366F1?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"/></a>
